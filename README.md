@@ -6,7 +6,7 @@
 
 - 🔭 I'm currently working on **SideBySide project - app for couples**
 
-- 🌱 I'm currently learning **Web development using React and static websites development using Astro.js**
+- 🌱 I'm currently learning **Web development using React, static websites development using Astro.js and mobile app development using React Native and Expo**
 
 - 📫 How to reach me **topetopinka7@seznam.cz**
 

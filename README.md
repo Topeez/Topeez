@@ -4,7 +4,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=Topeez&label=Profile views&color=0e75b6&style=flat" alt="Topeez" /> </p>
 
-- 🔭 I'm currently working on **SideBySide project - app for couples**
+- 🔭 I'm currently working on **SideBySide project - app for couples** and also on private startup project (mobile app) about finding nearest events in your area.
 
 - 🌱 I'm currently learning **Web development using React, static websites development using Astro.js and mobile app development using React Native and Expo**
 
